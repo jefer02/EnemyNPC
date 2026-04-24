@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Enemy NPC - Patron State</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <main class="layout">
+    <section class="hero">
+      <h1>Simulador Enemy NPC</h1>
+      <p>Demostracion academica del Patron State</p>
+    </section>
+
+    <section class="panel">
+      <h2>Estado del juego</h2>
+      <div class="grid">
+        <div class="card"><span>Tick</span><strong id="tick">-</strong></div>
+        <div class="card"><span>Estado enemigo</span><strong id="enemyState">-</strong></div>
+        <div class="card"><span>Vida enemigo</span><strong id="enemyHealth">-</strong></div>
+        <div class="card"><span>Vida jugador</span><strong id="playerHealth">-</strong></div>
+        <div class="card"><span>Distancia</span><strong id="distance">-</strong></div>
+        <div class="card"><span>Posicion enemigo</span><strong id="enemyPos">-</strong></div>
+        <div class="card"><span>Posicion jugador</span><strong id="playerPos">-</strong></div>
+      </div>
+    </section>
+
+    <section class="panel">
+      <h2>Acciones</h2>
+      <div class="actions">
+        <button data-action="tick">Ejecutar Tick</button>
+        <button data-action="detectPlayer">Detectar Jugador</button>
+        <button data-action="moveCloser">Moverse Cerca</button>
+        <button data-action="attack">Atacar</button>
+        <button data-action="receiveDamage">Recibir Danio</button>
+        <button data-action="escape">Escapar</button>
+        <button data-action="reset">Reiniciar</button>
+      </div>
+    </section>
+
+    <section class="panel">
+      <h2>Flujo de estados</h2>
+      <div class="flow">
+        <span id="statePatrol">PATRULLA</span>
+        <span>></span>
+        <span id="stateChase">PERSECUCION</span>
+        <span>></span>
+        <span id="stateAttack">ATAQUE</span>
+        <span>></span>
+        <span id="stateFlee">HUIDA</span>
+      </div>
+    </section>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
